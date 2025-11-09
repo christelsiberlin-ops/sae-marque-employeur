@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Présentation SAÉ 5.03 GPRH</title>
+    <!-- Chargement de Tailwind CSS pour le style -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Style simple pour la transition entre les slides */
+        .slide {
+            transition: opacity 0.5s ease-in-out;
+        }
+        /* Masquer les slides non actives (Tailwind 'hidden' n'est pas transitionnable) */
+        .slide:not(.active) {
+            opacity: 0;
+            position: absolute;
+            pointer-events: none;
+        }
+        .slide.active {
+            opacity: 1;
+            position: relative;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen font-sans p-4">
+
+    <!-- Conteneur principal de la présentation (format 16:9) -->
+    <div id="presentation" class="bg-white rounded-xl shadow-2xl w-full max-w-5xl aspect-[16/9] flex flex-col overflow-hidden">
+        
+        <!-- Conteneur des slides -->
+        <div id="slides-container" class="flex-grow relative w-full h-full">
+            
+            <!-- Slide 1: Titre -->
+            <div class="slide active p-12 flex flex-col items-center justify-center text-center h-full">
+                <span class="text-xl font-semibold text-blue-600">B.U.T. GEA - 3ème Année GPRH</span>
+                <h1 class="text-5xl font-bold text-gray-800 mt-4 mb-6">SAÉ 5.03 : La "Marque Employeur"</h1>
+                <p class="text-2xl text-gray-600">Une approche innovante de la gestion de projet RH au service de l'IUT.</p>
+            </div>
+
+            <!-- Slide 2: Contexte Pédagogique (Lien avec le référentiel) -->
+            <div class="slide p-12 flex flex-col items-center justify-center h-full">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8">Du Référentiel à l'Action</h2>
+                <div class="flex flex-row gap-8 w-full">
+                    <!-- Objectif Officiel -->
+                    <div class="w-1/2 bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <h3 class="text-xl font-semibold text-gray-700 mb-3">Objectif Référentiel (SAÉ 5.GPRH.03)</h3>
+                        <p class="text-lg font-medium">"Optimiser une politique de développement des compétences"</p>
+                        <p class="text-gray-600 mt-2">
+                            <strong>Problématique :</strong> "Comment optimiser une politique de développement des compétences en lien avec la stratégie de l’organisation ?"
+                        </p>
+                    </div>
+                    <!-- Notre Implémentation -->
+                    <div class="w-1/2 bg-blue-50 p-6 rounded-lg border border-blue-200">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3">Notre Implémentation Pratique</h3>
+                        <p class="text-lg font-medium">La "SAÉ Marque Employeur"</p>
+                        <p class="text-gray-600 mt-2">
+                            <strong>Problématique :</strong> "Comment faire des étudiants les acteurs de la stratégie de développement de l'image de notre IUT ?"
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Le Concept -->
+            <div class="slide p-12 flex flex-col items-center justify-center text-center h-full">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8">Le Concept : L'Agence RH Interne</h2>
+                <div class="flex space-x-8 w-full max-w-4xl">
+                    <div class="flex-1 p-6 bg-gray-50 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-semibold text-blue-600 mb-3">Le Client</h3>
+                        <p class="text-xl">L'IUT</p>
+                        <span class="text-gray-500">Notre Organisation</span>
+                    </div>
+                    <div class="flex-1 p-6 bg-gray-50 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-semibold text-blue-600 mb-3">Le Service RH</h3>
+                        <p class="text-xl">Étudiants BUT3 GPRH</p>
+                        <span class="text-gray-500">Nos Chefs de Projet</span>
+                    </div>
+                    <div class="flex-1 p-6 bg-gray-50 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-semibold text-blue-600 mb-3">Les Cibles</h3>
+                        <p class="text-xl">Lycéens & Étudiants</p>
+                        <span class="text-gray-500">Nos "Talents" & "Alumni"</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Les Projets -->
+            <div class="slide p-12 flex flex-col items-center justify-center h-full">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8">Un Portefeuille de Projets Réels</h2>
+                <ul class="grid grid-cols-2 gap-x-12 gap-y-4 text-left text-xl text-gray-700 list-disc list-inside">
+                    <li>Journées Portes Ouvertes (JPO)</li>
+                    <li>Cérémonie de Remise des Diplômes</li>
+                    <li>Concours d'éloquence</li>
+                    <li>Journée de la Solidarité</li>
+                    <li>Soirée de clôture Créa IUT</li>
+                    <li>Semaine des Maths</li>
+                    <li>Présentations du B.U.T. aux lycées</li>
+                    <li>Développement du réseau Alumni</li>
+                </ul>
+            </div>
+
+            <!-- Slide 5: Méthodologie AGILE -->
+            <div class="slide p-12 flex flex-col items-center justify-center h-full">
+                <h2 class="text-3xl font-bold text-gray-800 mb-10">Méthodologie : Gestion de Projet AGILE</h2>
+                <div class="flex items-center justify-around w-full">
+                    <!-- Étape 1 -->
+                    <div class="flex flex-col items-center text-center w-1/4">
+                        <div class="bg-blue-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold">1</div>
+                        <h3 class="text-xl font-semibold mt-4 mb-2">Sprint Planning</h3>
+                        <p class="text-gray-600">En début de séance : définition des objectifs et répartition des tâches.</p>
+                    </div>
+                    <!-- Flèche -->
+                    <svg class="w-16 h-16 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    <!-- Étape 2 -->
+                    <div class="flex flex-col items-center text-center w-1/4">
+                        <div class="bg-blue-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold">2</div>
+                        <h3 class="text-xl font-semibold mt-4 mb-2">Le Sprint</h3>
+                        <p class="text-gray-600">~2 semaines de travail en autonomie pour réaliser les tâches.</p>
+                    </div>
+                    <!-- Flèche -->
+                    <svg class="w-16 h-16 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    <!-- Étape 3 -->
+                    <div class="flex flex-col items-center text-center w-1/4">
+                        <div class="bg-blue-600 text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold">3</div>
+                        <h3 class="text-xl font-semibold mt-4 mb-2">Sprint Review</h3>
+                        <p class="text-gray-600">En début de séance N+1 : compte-rendu, démo et identification des blocages.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Maîtrise d'oeuvre -->
+            <div class="slide p-12 flex flex-col items-center justify-center h-full">
+                <h2 class="text-3xl font-bold text-gray-800 mb-10">Pédagogie : Compétition et Management</h2>
+                <div class="flex items-start justify-around w-full">
+                    <!-- Étape 1 -->
+                    <div class="flex flex-col items-center text-center w-1/4">
+                        <h3 class="text-xl font-semibold mt-4 mb-2">Phase 1: Compétition</h3>
+                        <p class="text-gray-600">Toutes les équipes "pitchent" leurs idées pour un projet (JPO, Alumni...).</p>
+                    </div>
+                    <!-- Flèche -->
+                    <svg class="w-16 h-16 text-gray-400 mt-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    <!-- Étape 2 -->
+                    <div class="flex flex-col items-center text-center w-1/4">
+                        <h3 class="text-xl font-semibold mt-4 mb-2">Phase 2: Sélection</h3>
+                        <p class="text-gray-600">La meilleure équipe (idée, présentation) est désignée "Maître d'Œuvre".</p>
+                    </div>
+                    <!-- Flèche -->
+                    <svg class="w-16 h-16 text-gray-400 mt-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                    <!-- Étape 3 -->
+                    <div class="flex flex-col items-center text-center w-1/4">
+                        <h3 class="text-xl font-semibold mt-4 mb-2">Phase 3: Management</h3>
+                        <p class="text-gray-600">L'équipe gagnante <strong class="text-blue-600">manage les autres équipes</strong> pour la réalisation du projet.</p>
+                    </div>
+                </div>
+                <p class="mt-10 text-xl text-blue-800 font-semibold bg-blue-100 p-4 rounded-lg">Les étudiants ne sont plus seulement exécutants, ils deviennent managers.</p>
+            </div>
+
+            <!-- Slide 7: Synergie BUT1 -->
+            <div class="slide p-12 flex flex-col items-center justify-center h-full">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8">Synergie Inter-Promotions</h2>
+                <div class="flex w-full items-center justify-center space-x-6">
+                    <!-- BUT 3 -->
+                    <div class="w-2/5 p-6 bg-blue-50 rounded-lg text-center shadow">
+                        <h3 class="text-xl font-semibold text-blue-700">BUT3 GPRH (SAÉ 5.03)</h3>
+                        <p class="text-lg">Les "Managers"</p>
+                        <ul class="text-left list-disc list-inside mt-2 text-gray-700">
+                            <li>Coordonnent</li>
+                            <li>Donnent les directives</li>
+                            <li>Gèrent la logistique globale</li>
+                        </ul>
+                    </div>
+                    <!-- Flèche -->
+                    <div class="flex flex-col items-center">
+                        <span class="text-lg font-medium text-gray-600">Supervisent</span>
+                        <svg class="w-12 h-12 text-gray-500 my-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+                        <span class="text-lg font-medium text-gray-600">Managent</span>
+                    </div>
+                    <!-- BUT 1 -->
+                    <div class="w-2/5 p-6 bg-gray-50 rounded-lg text-center shadow">
+                        <h3 class="text-xl font-semibold text-gray-700">BUT1 (SAÉ 1.01)</h3>
+                        <p class="text-lg">Le "Soutien Logistique" (5h)</p>
+                        <ul class="text-left list-disc list-inside mt-2 text-gray-700">
+                            <li>Accueil JPO</li>
+                            <li>Installation matérielle</li>
+                            <li>Support événementiel</li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="mt-8 text-xl text-gray-700">Validation de la SAÉ 1.01 ("Situer une organisation...") par une immersion concrète.</p>
+            </div>
+
+            <!-- Slide 8: Validation des Compétences -->
+            <div class="slide p-12 flex flex-col items-center justify-center h-full">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8">Validation des Compétences GPRH</h2>
+                <div class="w-full max-w-4xl text-left space-y-3">
+                    <p class="text-lg text-gray-700"><strong class="text-blue-600">AC35.02 (Recrutement):</strong> Gestion des JPO et interventions lycées pour "recruter" les futurs étudiants.</p>
+                    <p class="text-lg text-gray-700"><strong class="text-blue-600">AC35.03 (Comm. RH):</strong> Communication externe (Alumni, lycéens) et interne (gestion des BUT1).</p>
+                    <p class="text-lg text-gray-700"><strong class="text-blue-600">AC33.02 (Mener un projet):</strong> Gestion AGILE de A à Z (planning, budget, livrables).</p>
+                    <p class="text-lg text-gray-700"><strong class="text-blue-600">AC33.01 (Animer une équipe):</strong> Rôle de "Maître d'Œuvre" qui manage ses pairs et les BUT1.</p>
+                    <p class="text-lg text-gray-700"><strong class="text-blue-600">AC32.04 (Minimisation des risques):</strong> Gestion des aléas de l'événementiel (budget, sécurité, technique).</p>
+                    <p class="text-lg text-gray-700"><strong class="text-blue-600">AC35.06 (Analyse des résultats):</strong> Débriefings post-projet pour mesurer la performance (satisfaction, présence...).</p>
+                </div>
+            </div>
+
+            <!-- Slide 9: Bénéfices & Conclusion -->
+            <div class="slide p-12 flex flex-col items-center justify-center h-full">
+                <h2 class="text-3xl font-bold text-gray-800 mb-8">Bénéfices de l'Approche</h2>
+                <div class="flex space-x-8 w-full">
+                    <!-- Pour l'étudiant -->
+                    <div class="w-1/2 p-6 bg-green-50 rounded-lg border border-green-200">
+                        <h3 class="text-xl font-semibold text-green-700 mb-3">Pour l'Étudiant</h3>
+                        <ul class="text-left list-disc list-inside text-gray-700 space-y-2">
+                            <li>Développe des *soft skills* (leadership, agilité, gestion du stress).</li>
+                            <li>Passe de "savoir" à "savoir-faire" et "savoir-être".</li>
+                            <li>Devient manager, communicant et chef de projet.</li>
+                            <li>Se crée un portfolio de réalisations concrètes.</li>
+                        </ul>
+                    </div>
+                    <!-- Pour l'IUT -->
+                    <div class="w-1/2 p-6 bg-blue-50 rounded-lg border border-blue-200">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-3">Pour l'IUT</h3>
+                        <ul class="text-left list-disc list-inside text-gray-700 space-y-2">
+                            <li>Renforce sa "Marque Employeur" et son image.</li>
+                            <li>Professionnalise l'organisation de ses événements.</li>
+                            <li>Crée une forte cohésion inter-promotions.</li>
+                            <li>Dynamise le réseau Alumni.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Conclusion -->
+            <div class="slide active p-12 flex flex-col items-center justify-center text-center h-full">
+                <h1 class="text-5xl font-bold text-gray-800 mt-4 mb-6">Merci de votre attention</h1>
+                <p class="text-2xl text-gray-600">Des questions ?</p>
+            </div>
+            
+        </div>
+
+        <!-- Navigation -->
+        <div id="navigation" class="flex-shrink-0 flex justify-between p-4 bg-gray-800">
+            <button id="prevBtn" aria-label="Slide précédente" onclick="prevSlide()" class="bg-gray-600 text-white px-6 py-2 rounded-lg hover:bg-gray-500 disabled:bg-gray-700 disabled:opacity-50 disabled:cursor-not-allowed">
+                Précédent
+            </button>
+            <span id="slide-counter" class="text-gray-300 text-lg flex items-center">Slide 1 / 10</span>
+            <button id="nextBtn" aria-label="Slide suivante" onclick="nextSlide()" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-500 disabled:bg-blue-800 disabled:opacity-50 disabled:cursor-not-allowed">
+                Suivant
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const slideCounter = document.getElementById('slide-counter');
+
+        function showSlide(n) {
+            // Cacher l'ancienne slide
+            slides[currentSlide].classList.remove('active');
+            
+            // Mettre à jour l'index
+            currentSlide = n;
+
+            // Afficher la nouvelle slide
+            slides[currentSlide].classList.add('active');
+
+            // Mettre à jour le compteur
+            slideCounter.textContent = `Slide ${currentSlide + 1} / ${totalSlides}`;
+
+            // Mettre à jour les boutons
+            prevBtn.disabled = (currentSlide === 0);
+            nextBtn.disabled = (currentSlide === totalSlides - 1);
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides - 1) {
+                showSlide(currentSlide + 1);
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 0) {
+                showSlide(currentSlide - 1);
+            }
+        }
+
+        // Initialisation au chargement de la page
+        document.addEventListener('DOMContentLoaded', () => {
+            // Cacher toutes les slides sauf la première
+            slides.forEach((slide, index) => {
+                if (index !== 0) {
+                    slide.classList.remove('active');
+                } else {
+                    slide.classList.add('active');
+                }
+            });
+            showSlide(0); // Assurer l'état initial correct
+        });
+
+        // Bonus: Navigation au clavier (flèches gauche/droite)
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                prevSlide();
+            }
+        });
+    </script>
+
+</body>
+</html>
